@@ -1,0 +1,1 @@
+{"build": 29, "file": "Spaller.zip", "notes": "Glow changes from build 28 reverted (budgets kept); fire no longer flickers the bloom: flames fade in instead of popping on at full brightness, their extra brightness eases off smoothly, and fast replays no longer spit out bursts of flames"}
